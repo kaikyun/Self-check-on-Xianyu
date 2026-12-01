@@ -26,4 +26,6 @@
 
 ## 安装
 
-把本仓库 clone 到 Muse 的 custom-skills 目录下，文件夹名 `xianyu-self-check`，即可使用。
+不会用代码也没关系，按 [新手指南](docs/新手指南.md) 一步一步来就行。
+
+遇到问题先看 [常见问题](docs/常见问题.md)。
